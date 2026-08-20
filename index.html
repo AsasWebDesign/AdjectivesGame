@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adjectives Vocabulary Game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="brand">Adjectives Vocabulary</div>
+    <div class="progress-wrap">
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="status" id="statusText">Vocabulary</div>
+    </div>
+  </div>
+
+  <section class="screen" id="vocabScreen">
+    <h1>Adjectives</h1>
+    <p class="lead">Explore the vocabulary before starting the challenge. Hover over a word, focus it with the keyboard, or tap it to see the Portuguese translation.</p>
+    <div class="vocab-grid" id="vocabGrid"></div>
+    <div class="actions"><button class="btn primary" id="startBtn" type="button">Start the 15 challenges</button></div>
+    <div class="smallnote">Vocabulary source: Games to Learn English — Adjectives.</div>
+  </section>
+
+  <section class="screen hidden" id="gameScreen">
+    <div class="game-meta"><span id="questionCount"></span><span id="scoreText"></span></div>
+    <h2 id="challengeTitle"></h2>
+    <div class="context" id="challengeContext"></div>
+    <div class="choice-grid" id="choiceGrid"></div>
+    <div class="feedback hidden" id="feedback"><div class="label" id="feedbackLabel"></div><div class="full-sentence" id="sentence"></div></div>
+    <div class="actions"><button class="btn primary hidden" id="nextBtn" type="button">Next</button><button class="btn secondary" id="backToVocabBtn" type="button">Vocabulary list</button></div>
+  </section>
+
+  <section class="screen hidden" id="resultScreen">
+    <h1>Finished.</h1>
+    <p class="lead">Your final score:</p>
+    <div class="score-big" id="finalScore"></div>
+    <p class="lead" id="finalMessage"></p>
+    <div class="actions"><button class="btn primary" id="restartBtn" type="button">Play again</button><button class="btn secondary" id="showVocabBtn" type="button">Vocabulary list</button></div>
+  </section>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
